@@ -1,117 +1,194 @@
 # Introdução
 
-Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto.
+A Biblioteca da Universidade Polaris constitui um dos principais pilares de apoio às atividades acadêmicas e científicas da instituição, disponibilizando acesso a livros físicos, materiais digitais, periódicos e serviços de empréstimo e consulta ao acervo. Com o avanço das tecnologias da informação e o crescimento da comunidade acadêmica, torna-se imprescindível a modernização dos processos de gestão da biblioteca, de modo a garantir maior eficiência operacional, integração sistêmica e acessibilidade aos usuários.
 
 ## Problema
-Nesse momento você deve apresentar o problema que a sua aplicação deve  resolver. No entanto, não é a hora de comentar sobre a aplicação.
 
-Descreva também o contexto em que essa aplicação será usada, se  houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de  fato existir, pois ainda não é a hora de apresentar requisitos  detalhados ou projetos.
+A Biblioteca Polaris enfrenta como desafio central a ineficiência na gestão integrada de seus processos operacionais e informacionais. O crescimento da comunidade acadêmica e a ampliação do acervo físico e digital intensificaram a complexidade das atividades relacionadas a empréstimos, devoluções, reservas e controle de disponibilidade de materiais.
 
-Nesse momento, o grupo pode optar por fazer uso  de ferramentas como Design Thinking, que permite um olhar de ponta a ponta para o problema.
+Atualmente, observam-se falhas no acompanhamento de prazos, ausência de mecanismos automatizados de comunicação com os usuários e dificuldades na consolidação de informações administrativas. Essas limitações impactam diretamente a experiência da comunidade acadêmica, que enfrenta obstáculos no acesso ágil à informação, e afetam a equipe responsável pela gestão do acervo, que lida com retrabalho e inconsistências operacionais.
 
-> **Links Úteis**:
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
+A relevância do problema torna-se ainda mais evidente diante da crescente demanda por acesso remoto, serviços digitais e maior autonomia por parte dos usuários. Sem a modernização de seus processos e estruturas informacionais, a biblioteca tende a enfrentar aumento de inconsistências operacionais, sobrecarga administrativa e insatisfação da comunidade acadêmica.
+
+Dessa forma, o problema identificado não se limita a falhas pontuais de processo, mas refere-se a uma limitação estrutural na gestão integrada da biblioteca universitária, com impactos operacionais, estratégicos e institucionais.
 
 ## Objetivos
 
-Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. 
+### Objetivo Geral
 
-Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
- 
-> **Links Úteis**:
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+Desenvolver um sistema integrado de gestão para a Biblioteca da Universidade Polaris, com o objetivo de modernizar seus processos operacionais, facilitar o acesso da comunidade acadêmica aos materiais disponíveis e fornecer suporte estratégico à administração por meio de informações consolidadas e em tempo real.
+
+### Objetivos Específicos
+Analisar os fluxos atuais de empréstimo e devolução da biblioteca.
+Projetar uma arquitetura integrada que permita centralização e escalabilidade da gestão do acervo.
+Automatizar os processos de solicitação, aprovação e registro de empréstimos.
+Reduzir o tempo médio de atendimento nas operações de retirada e devolução de livros.
+Disponibilizar consulta online ao catálogo, ampliando o acesso remoto aos serviços da biblioteca.
+Melhorar a experiência do usuário por meio de notificações automatizadas e acompanhamento em tempo real do status dos empréstimos.
 
 ## Justificativa
 
-Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
+A crescente digitalização dos serviços acadêmicos e o aumento da demanda por acesso remoto à informação tornam indispensável a modernização dos sistemas de bibliotecas universitárias. A Biblioteca da Universidade Polaris, como unidade de apoio ao ensino, pesquisa e extensão, necessita de uma solução tecnológica que acompanhe a evolução das necessidades de seus usuários e da própria instituição.
 
-O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
-
-> **Links Úteis**:
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+O desenvolvimento de uma Biblioteca Digital Distribuída justifica-se pela necessidade de melhorar a eficiência operacional no gerenciamento do acervo, otimizar o controle de empréstimos e devoluções e ampliar o acesso aos serviços oferecidos, independentemente de localização ou horário. A adoção de uma arquitetura distribuída possibilita maior escalabilidade, disponibilidade e integração entre os diferentes módulos do sistema, além de facilitar sua manutenção e evolução futura.
 
 ## Público-Alvo
 
-Descreva quem serão as pessoas que usarão a sua aplicação indicando os diferentes perfis. O objetivo aqui não é definir quem serão os clientes ou quais serão os papéis dos usuários na aplicação. A ideia é, dentro do possível, conhecer um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações
-hierárquicas, etc.
+O sistema proposto é destinado a diferentes perfis de usuários da Universidade Polaris, tanto a comunidade acadêmica quanto a equipe administrativa da biblioteca.
 
-Adicione informações sobre o público-alvo por meio de uma descrição textual, diagramas de personas e mapa de stakeholders.
+**O público-alvo é composto por:**
 
-> **Links Úteis**:
-> - [Público-alvo](https://blog.hotmart.com/pt-br/publico-alvo/)
-> - [Como definir o público alvo](https://exame.com/pme/5-dicas-essenciais-para-definir-o-publico-alvo-do-seu-negocio/)
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
+**Estudantes de graduação e pós-graduação**, que utilizarão a aplicação Mobile e Web para consulta ao acervo, realização de reservas, empréstimos, renovações e acompanhamento de prazos;
+
+**Professores e pesquisadores**, que necessitam de acesso rápido e organizado aos materiais bibliográficos para apoio às atividades de ensino e pesquisa;
+
+**Bibliotecários e equipe administrativa**, responsáveis pelo cadastro, gerenciamento e controle do acervo, dos usuários e dos processos de empréstimo e devolução por meio da aplicação Web administrativa;
+
+**Gestores da instituição**, que poderão se beneficiar de informações para apoio à tomada de decisão e planejamento estratégico dos serviços da biblioteca.
+
+<img width="1536" height="1024" alt="diagramas de personas e mapa de stakeholders" src="https://github.com/user-attachments/assets/9c75057c-e8cd-4b1c-908f-3ca470064a7e" />
 
 # Especificações do Projeto
-
 ## Requisitos
+A técnica de priorização de requisitos adotada foi o método MoSCoW, um modelo qualitativo que organiza os requisitos de acordo com sua essencialidade para o sistema. Essa abordagem permite estruturar os requisitos de forma clara, evidenciando quais funcionalidades são críticas para o funcionamento do sistema, quais são importantes, quais são desejáveis e quais não serão implementadas neste ciclo.
 
-As tabelas que se seguem apresentam os requisitos funcionais e não funcionais que detalham o escopo do projeto. Para determinar a prioridade de requisitos, aplicar uma técnica de priorização de requisitos e detalhar como a técnica foi aplicada.
+O princípio da técnica consiste em analisar cada requisito quanto à sua importância para o sistema e impacto no funcionamento geral. Com base nessa análise, cada requisito é classificado em uma das quatro categorias do MoSCoW:
+* **M – Must have (Essencial)**: requisitos críticos, sem os quais o sistema não pode funcionar.
+* **S – Should have (Importante)**: requisitos relevantes, mas cuja ausência não inviabiliza a operação imediata do sistema.
+* **C – Could have (Desejável)**: requisitos que agregam valor, mas que podem ser implementados em fases futuras.
+* **W – Won’t have (Não terá neste ciclo)**: requisitos que não serão implementados no escopo atual, podendo ser considerados em futuras versões.
 
 ### Requisitos Funcionais
-
-|ID    | Descrição do Requisito  | Prioridade |
-|------|-----------------------------------------|----|
-|RF-001| Permitir que o usuário cadastre tarefas | ALTA | 
-|RF-002| Emitir um relatório de tarefas no mês   | MÉDIA |
+| ID    | Descrição do Requisito                                                                 | Prioridade |
+|-------|----------------------------------------------------------------------------------------|-----------|
+| RF01  | O sistema deve permitir o cadastro de livros                                           | M |
+| RF02  | O sistema deve disponibilizar listas com requisições de empréstimo para aprovação ou reprovação | M |
+| RF03  | O sistema deve disponibilizar lista de empréstimos realizados, com seus respectivos status | M |
+| RF04  | O sistema deve permitir o cadastro de usuários, incluindo nome e e-mail, com envio de notificação ao administrador do sistema | M |
+| RF05  | O sistema deve disponibilizar lista de livros para download e retirada, com opções de filtro por nome, categoria ou autor | M |
+| RF06  | O sistema deve bloquear o empréstimo de novos livros caso o aluno esteja com pendência | M |
+| RF07  | O sistema deve disponibilizar a criação de empréstimo manual              | S |
+| RF08  | O sistema deve permitir o agendamento de retirada do livro na biblioteca               | S |
+| RF09  | O sistema deve permitir o download de conteúdos eletrônicos                             | S |
+| RF10  | O sistema deve disponibilizar visualização do status do empréstimo, com possibilidade de justificar atraso, antecipar entrega ou solicitar adiamento |S |
+| RF11  | O sistema deve permitir visualização de livros emprestados, conteúdos baixados e livros desejados | C |
+| RF12  | O sistema deve oferecer recomendações baseadas nos livros emprestados ou baixados pelo usuário | C |
 
 ### Requisitos não Funcionais
-
-|ID     | Descrição do Requisito  |Prioridade |
+|ID     | Descrição do Requisito  | Prioridade |
 |-------|-------------------------|----|
-|RNF-001| O sistema deve ser responsivo para rodar em um dispositivos móvel | MÉDIA | 
-|RNF-002| Deve processar requisições do usuário em no máximo 3s |  BAIXA | 
-
-Com base nas Histórias de Usuário, enumere os requisitos da sua solução. Classifique esses requisitos em dois grupos:
-
-- [Requisitos Funcionais
- (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
- correspondem a uma funcionalidade que deve estar presente na
-  plataforma (ex: cadastro de usuário).
-- [Requisitos Não Funcionais
-  (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
-  correspondem a uma característica técnica, seja de usabilidade,
-  desempenho, confiabilidade, segurança ou outro (ex: suporte a
-  dispositivos iOS e Android).
-Lembre-se que cada requisito deve corresponder à uma e somente uma
-característica alvo da sua solução. Além disso, certifique-se de que
-todos os aspectos capturados nas Histórias de Usuário foram cobertos.
+| RNF01  | O sistema deve responder às requisições em até 3 segundos                               | M |
+| RNF02  | O sistema deve suportar no mínimo 6.000 usuários simultâneos                            | M |
+| RNF03  | O sistema deve exigir autenticação por login e senha                                    | M |
+| RNF04  | O sistema deve armazenar senhas de forma criptografada                                  | M |
+| RNF05  | O sistema deve restringir funcionalidades administrativas por perfil                   | M |
+| RNF06  | O sistema deve registrar logs de ações críticas                                         | S |
+| RNF07  | O sistema deve possuir interface intuitiva, compatível com navegadores modernos e otimizado para cada tela | S |
+| RNF08  | O sistema deve apresentar mensagens de erro claras e objetivas                           | C |
 
 ## Restrições
-
 O projeto está restrito pelos itens apresentados na tabela a seguir.
 
 |ID| Restrição                                             |
 |--|-------------------------------------------------------|
-|01| O projeto deverá ser entregue até o final do semestre |
-|02| Não pode ser desenvolvido um módulo de backend        |
-
-Enumere as restrições à sua solução. Lembre-se de que as restrições geralmente limitam a solução candidata.
-
-> **Links Úteis**:
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
+|01| O escopo da solução está limitado às funcionalidades descritas neste documento |
+|02| A implementação deverá priorizar os requisitos classificados como “Must Have”, conforme o método MoSCoW|
+|03| A solução deverá seguir o modelo de arquitetura distribuída definido no projeto|
+|04| O projeto deverá ser concluído até o final do semestre|
+|05| A validação prática da solução ocorrerá em ambiente acadêmico e de demonstração|
 
 # Catálogo de Serviços
+O catálogo de serviços apresenta os serviços disponibilizados pelo sistema de biblioteca universitária, descrevendo suas finalidades, funcionalidades e o público ao qual se destinam. Cada serviço representa uma entrega concreta do sistema aos seus usuários, estruturando as operações relacionadas à gestão de livros, empréstimos e conteúdos digitais.
 
-Descreva aqui todos os serviços que serão disponibilizados pelo seu projeto, detalhando suas características e funcionalidades.
+Os serviços estão organizados conforme o perfil de acesso (Aluno e Administrador), refletindo as permissões e responsabilidades de cada tipo de usuário.
 
-# Arquitetura da Solução
+## Serviços destinados ao Aluno
+### Serviço de Cadastro e Login de Usuário<br/>
+Responsável por permitir que novos usuários se registrem no sistema e realizem autenticação para acessar as funcionalidades da plataforma.
+* Permite que os usuários criem uma conta com nome, email;
+* Validação de informações obrigatórias para login;
+* Envio automático de notificação ao administrador, em caso de cadastro.
 
-Definição de como o software é estruturado em termos dos componentes que fazem parte da solução e do ambiente de hospedagem da aplicação.
+### Serviço de Consulta ao Catálogo<br/>
+Disponibiliza aos usuários a visualização do acervo da biblioteca, permitindo buscar e filtrar livros conforme diferentes critérios.
+* Listagem de livros físicos e digitais
+* Filtros por nome, autor ou categoria
+* Visualização de disponibilidade
 
-![arq](https://github.com/user-attachments/assets/b9402e05-8445-47c3-9d47-f11696e38a3d)
+### Serviço de Solicitação e Agendamento de Empréstimo<br/>
+Permite que os usuários solicitem o empréstimo de livros e escolham a data para retirada, acompanhando o andamento da solicitação.
+* Envio de solicitação de empréstimo
+* Escolha de data para retirada
+* Acompanhamento do status da solicitação
+
+### Serviço de Download de Conteúdo Digital<br/>
+Oferece acesso a materiais digitais disponíveis no acervo, permitindo que os usuários realizem downloads diretamente pelo sistema.
+* Acesso a conteúdos digitais
+* Download direto pelo sistema
+* Registro do histórico de downloads
+
+### Serviço de Acompanhamento de Empréstimos<br/>
+Permite que os usuários monitorem seus empréstimos ativos e resolvam possíveis pendências relacionadas a atrasos ou prorrogações.
+* Visualização de status
+* Solicitação de adiamento
+* Justificativa de atraso
+* Consulta de pendências
+
+### Serviço de Recomendações<br/>
+Utiliza o histórico de empréstimos dos usuários para sugerir novos títulos que possam ser de seu interesse.
+* Análise de empréstimos anteriores
+* Sugestão automatizada de novos títulos
+
+## Serviços destinados ao Administrador
+
+### Serviço de Gestão de Acervo<br/>
+Permite que administradores realizem o gerenciamento completo do catálogo de livros disponíveis no sistema.
+* Cadastro de novos livros
+* Atualização de informações
+* Controle de disponibilidade
+
+### Serviço de Gestão de Empréstimos<br/>
+Responsável pelo controle administrativo das solicitações e registros de empréstimos realizados pelos usuários.
+* Aprovação ou reprovação de solicitações
+* Criação manual de empréstimos
+* Visualização de todos os empréstimos
+* Controle de status
+
+### Serviço de Controle de Pendências<br/>
+Permite monitorar atrasos e irregularidades nos empréstimos, aplicando restrições quando necessário.
+* Identificação de atrasos
+* Aplicação de restrições automáticas
+* Registro de irregularidades
+
+# Arquitetura e Tecnologia
+
+A arquitetura do sistema fundamenta-se em uma estrutura de Camadas Desacopladas, estruturado garantindo a separação de interesses e um formato modular que permite escalabilidade da aplicação, tanto vertical quanto horizontal. O ecossistema é dividido entre uma base de dados centralizada, um núcleo de serviços (Backend) e interfaces multiplataforma (Frontend e Mobile).
+
+A persistência das informações é gerenciada por um banco de dados unificado MariaDB, utilizando o modelo relacional para garantir a consistência e a atomicidade das operações.
+
+Nenhuma interface de usuário possui permissão de conexão direta com o SGDB; toda e qualquer interação é realizada exclusivamente através de uma API RESTful. Esta API atua como o único ponto de entrada lógico do sistema, centralizando o processamento em um modelo Cliente-Servidor, utilizando-se estrutura de **middlewares** para garantir aspectos como os de segurança, confidencialidade  e resistência contra falhas. Essa mediação cliente-servidor será feita por meio de protocolo HTTP, uma convenção para sistemas dessa natureza que garante modificabilidade e permite Interação Sem Estado(_Stateless_).
+
+O sistema provê suporte multiplataforma para os usuários finais, consumindo a API centralizada.
+
+<img width="1240" height="640" alt="image" src="https://github.com/user-attachments/assets/2e289b0e-3f1d-4f8a-a7d6-9eed0e46bb36" />
 
 
-## Tecnologias Utilizadas
+# Hospedagem e Deploy Contínuo (CI/CD)
 
-Descreva aqui qual(is) tecnologias você vai usar para resolver o seu problema, ou seja, implementar a sua solução. Liste todas as tecnologias envolvidas, linguagens a serem utilizadas, serviços web, frameworks, bibliotecas, IDEs de desenvolvimento, e ferramentas.
+O workflow de software segue práticas de *DevOps*:
 
-Apresente também uma figura explicando como as tecnologias estão relacionadas ou como uma interação do usuário com o sistema vai ser conduzida, por onde ela passa até retornar uma resposta ao usuário.
+*   **Database:** Nossa base de dados será hospedada em uma instância do Amazon RDS (Relational Database Service), o que garante alta disponibilidade, escalabilidade e backups automatizados. Por questões de segurança, o banco ficará isolado em uma sub-rede privada (VPC), sendo acessível de forma exclusiva pelo servidor backend através apenas dos protocolos nativos do banco de dados.
+*   **Monorepo de Interfaces:** As aplicações voltadas ao usuário final ficarão no mesmo repositório, facilitando a padronização visual, a manutenção e a reusabilidade de código entre as plataformas. Todo o processo de testes, build e distribuição é automatizado via **GitHub Actions**, garantindo o _deploy_ contínuo das mudanças.
+*   **Serviços Backend:** O servidor de API possui seu próprio pipeline de entrega contínua, automatizado pelo **GitHub Actions**. Esta API atua como a ponte entre o banco de dados e as interfaces, processando as regras de negócio e aplicando políticas de CORS (Cross-Origin Resource Sharing) para garantir que apenas as nossas aplicações oficiais (Web e Mobile) tenham permissão para consumir os dados.
 
-## Hospedagem
+# Tecnologias Utilizadas
 
-Explique como a hospedagem e o lançamento da plataforma foi feita.
+Para a construção e manutenção do ecossistema, o projeto adota a seguinte stack tecnológica:
+
+* **Banco de Dados**: Maria DB
+* **Backend (API)**: Node.js + Typescript & Express
+* **Frontend Web**: React utilizando Tailwind CSS
+* **Frontend Mobile**: React Native
+* **Infraestrutura e Cloud**: Amazon Web Services (AWS RDS e VPC)
+* **Automação e CI/CD**: GitHub Actions
+
