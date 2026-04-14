@@ -1,57 +1,67 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** Aguardando primeira execução automática
+**Última atualização:** 14/04/2026 23:05
 
 ---
 
 ## 📈 Resumo Geral de Contribuições
 
-Este relatório é gerado automaticamente toda segunda-feira e rastreia as contribuições individuais de cada membro da equipe.
+| Aluno                 |   Commits |   Linhas+ |   Linhas- |   Arquivos |   Docs Commits |   Docs Arquivos |
+|-----------------------|-----------|-----------|-----------|------------|----------------|-----------------|
+| Bruno Alfeu           |        21 |       530 |        66 |         11 |             14 |               5 |
+| Gabriel               |        10 |     97732 |       107 |        102 |              0 |               0 |
+| Gabriel Oliveira      |        26 |       195 |        61 |         12 |             23 |               5 |
+| Guilherme Mendonca    |        11 |      1079 |       362 |         20 |              9 |               3 |
+| Isaac                 |         2 |       424 |       224 |          6 |              0 |               0 |
+| Isaac Samuel          |        11 |        77 |        72 |          5 |             10 |               4 |
+| Mathbkj               |        20 |      1354 |       355 |         30 |              0 |               0 |
+| Mukimiw4a             |        23 |      1136 |       200 |         13 |             18 |               7 |
+| YanGuimaraesMartins   |        10 |       300 |        16 |          8 |              7 |               4 |
+| github-actions[bot]   |        55 |       373 |       363 |          3 |             55 |               1 |
+| github-classroom[bot] |         1 |      2152 |         0 |         45 |              1 |              13 |
+| guigsmendonca         |        20 |       178 |       150 |          9 |             16 |               4 |
 
-| Aluno | Commits | Linhas+ | Linhas- | Arquivos | Docs Commits | Docs Arquivos |
-| --- | --- | --- | --- | --- | --- | --- |
-| _Aguardando dados..._ | - | - | - | - | - | - |
 
-## 📅 Contribuições Semanais 
+## 📅 Contribuições Semanais (Todo o Semestre)
 
-_Os dados semanais serão atualizados automaticamente após a primeira execução. O sistema rastreia as últimas 24 semanas (aproximadamente 6 meses = 1 semestre)._
+**2026-04-07**: Bruno Alfeu: 9, Gabriel: 5, Gabriel Oliveira: 9, Guilherme Mendonca: 4, Isaac Samuel: 1, Mathbkj: 10, Mukimiw4a: 10, github-actions[bot]: 29, guigsmendonca: 1
+
+**2026-03-31**: Bruno Alfeu: 1, github-actions[bot]: 2
+
+**2026-03-24**: Mathbkj: 2, Mukimiw4a: 3, github-actions[bot]: 5, guigsmendonca: 1
+
+**2026-03-17**: Bruno Alfeu: 3, Gabriel: 2, Gabriel Oliveira: 5, Guilherme Mendonca: 7, Isaac: 2, Isaac Samuel: 3, YanGuimaraesMartins: 3, github-actions[bot]: 17, guigsmendonca: 6
+
+**2026-03-10**: Gabriel: 3, Gabriel Oliveira: 4, Isaac Samuel: 1, Mathbkj: 8, Mukimiw4a: 2, github-actions[bot]: 2
+
+**2026-03-03**: Bruno Alfeu: 6, Gabriel Oliveira: 6, Isaac Samuel: 5, Mukimiw4a: 6, YanGuimaraesMartins: 5, guigsmendonca: 6
+
+**2026-02-24**: Bruno Alfeu: 2, Gabriel Oliveira: 2, Isaac Samuel: 1, Mukimiw4a: 2, YanGuimaraesMartins: 2, guigsmendonca: 6
+
+**2026-02-17**: github-classroom[bot]: 1
+
+
 
 ## 📊 Visualização Gráfica
 
-_Os gráficos serão gerados automaticamente após commits serem feitos no projeto._
+![Contribuições Semanais](img/contribution-weekly.png)
+
+
 
 ## ℹ️ Observações
 
 - **Commits**: Número total de commits realizados
+
 - **Linhas+**: Linhas de código adicionadas
+
 - **Linhas-**: Linhas de código removidas
+
 - **Arquivos**: Número de arquivos únicos modificados
+
 - **Docs Commits**: Commits em arquivos de documentação
+
 - **Docs Arquivos**: Arquivos de documentação modificados
 
-### Como funciona?
-
-O relatório de contribuições é atualizado automaticamente através de GitHub Actions:
-
-1. **Execução Automática**: Toda segunda-feira às 00:00 UTC
-2. **Execução Manual**: Pode ser executada manualmente na aba "Actions" do GitHub
-3. **Execução por Push**: Também executa quando há commits em `src/` ou `docs/`
-
-### Métricas Rastreadas
-
-- ✅ Commits por autor e por semana
-- ✅ Linhas de código adicionadas/removidas
-- ✅ Arquivos modificados
-- ✅ Contribuições específicas em documentação
-- ✅ Visualizações gráficas (linha e pizza)
-
-### Para Professores
-
-Este relatório facilita a avaliação individual dos alunos, mostrando:
-- Distribuição do trabalho entre os membros
-- Consistência de contribuições ao longo do tempo
-- Participação em documentação vs. código
-- Padrões de atividade semanal
 
 ---
 
