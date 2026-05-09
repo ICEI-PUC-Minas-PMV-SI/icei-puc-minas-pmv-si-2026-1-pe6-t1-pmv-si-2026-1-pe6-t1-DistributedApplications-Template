@@ -1,57 +1,75 @@
 # 📊 Relatório de Contribuições do Projeto
 
-**Última atualização:** Aguardando primeira execução automática
+**Última atualização:** 09/05/2026 04:32
 
 ---
 
 ## 📈 Resumo Geral de Contribuições
 
-Este relatório é gerado automaticamente toda segunda-feira e rastreia as contribuições individuais de cada membro da equipe.
+| Aluno                  |   Commits |   Linhas+ |   Linhas- |   Arquivos |   Docs Commits |   Docs Arquivos |
+|------------------------|-----------|-----------|-----------|------------|----------------|-----------------|
+| Bruno Alfeu            |        33 |      1917 |       655 |         37 |             15 |               5 |
+| Gabriel                |        13 |     99464 |       334 |        134 |              0 |               0 |
+| Gabriel Oliveira       |        36 |       208 |        80 |         13 |             29 |               5 |
+| Guilherme Mendonca     |        11 |      1079 |       362 |         20 |              9 |               3 |
+| Guilherme Mendonça     |         2 |       768 |         8 |         19 |              1 |               2 |
+| Isaac                  |         2 |       424 |       224 |          6 |              0 |               0 |
+| Isaac Samuel           |        12 |        85 |        72 |          6 |             11 |               5 |
+| Mathbkj                |        38 |     32446 |      6898 |        205 |              3 |               1 |
+| Mukimiw4a              |        38 |      1327 |       235 |         31 |             28 |               9 |
+| YanGuimaraesMartins    |        10 |       300 |        16 |          8 |              7 |               4 |
+| copilot-swe-agent[bot] |         1 |         0 |         0 |          0 |              0 |               0 |
+| github-actions[bot]    |        88 |       673 |       655 |          3 |             88 |               1 |
+| github-classroom[bot]  |         1 |      2152 |         0 |         45 |              1 |              13 |
+| guigsmendonca          |        21 |       178 |       150 |          9 |             16 |               4 |
 
-| Aluno | Commits | Linhas+ | Linhas- | Arquivos | Docs Commits | Docs Arquivos |
-| --- | --- | --- | --- | --- | --- | --- |
-| _Aguardando dados..._ | - | - | - | - | - | - |
 
-## 📅 Contribuições Semanais 
+## 📅 Contribuições Semanais (Todo o Semestre)
 
-_Os dados semanais serão atualizados automaticamente após a primeira execução. O sistema rastreia as últimas 24 semanas (aproximadamente 6 meses = 1 semestre)._
+**2026-05-02**: Bruno Alfeu: 7, Gabriel: 3, Gabriel Oliveira: 5, Guilherme Mendonça: 2, Mathbkj: 17, Mukimiw4a: 6, copilot-swe-agent[bot]: 1, github-actions[bot]: 15, guigsmendonca: 1
+
+**2026-04-25**: Mathbkj: 1, Mukimiw4a: 3, github-actions[bot]: 3
+
+**2026-04-18**: Mukimiw4a: 5, github-actions[bot]: 6
+
+**2026-04-11**: Bruno Alfeu: 14, Gabriel: 5, Gabriel Oliveira: 14, Guilherme Mendonca: 4, Isaac Samuel: 2, Mathbkj: 7, Mukimiw4a: 7, github-actions[bot]: 34, guigsmendonca: 1
+
+**2026-04-04**: Bruno Alfeu: 1, Mathbkj: 3, Mukimiw4a: 4, github-actions[bot]: 6
+
+**2026-03-28**: github-actions[bot]: 2, guigsmendonca: 1
+
+**2026-03-21**: Gabriel: 2, Gabriel Oliveira: 3, Guilherme Mendonca: 5, Isaac: 2, Isaac Samuel: 3, Mathbkj: 2, Mukimiw4a: 3, YanGuimaraesMartins: 3, github-actions[bot]: 17, guigsmendonca: 6
+
+**2026-03-14**: Bruno Alfeu: 3, Gabriel: 2, Gabriel Oliveira: 2, Guilherme Mendonca: 2, Isaac Samuel: 1, Mathbkj: 8, Mukimiw4a: 2, github-actions[bot]: 5
+
+**2026-03-07**: Bruno Alfeu: 6, Gabriel: 1, Gabriel Oliveira: 10, Isaac Samuel: 5, Mukimiw4a: 6, YanGuimaraesMartins: 5, guigsmendonca: 6
+
+**2026-02-28**: Bruno Alfeu: 2, Gabriel Oliveira: 2, Isaac Samuel: 1, Mukimiw4a: 2, YanGuimaraesMartins: 2, guigsmendonca: 6
+
+**2026-02-14**: github-classroom[bot]: 1
+
+
 
 ## 📊 Visualização Gráfica
 
-_Os gráficos serão gerados automaticamente após commits serem feitos no projeto._
+![Contribuições Semanais](img/contribution-weekly.png)
+
+
 
 ## ℹ️ Observações
 
 - **Commits**: Número total de commits realizados
+
 - **Linhas+**: Linhas de código adicionadas
+
 - **Linhas-**: Linhas de código removidas
+
 - **Arquivos**: Número de arquivos únicos modificados
+
 - **Docs Commits**: Commits em arquivos de documentação
+
 - **Docs Arquivos**: Arquivos de documentação modificados
 
-### Como funciona?
-
-O relatório de contribuições é atualizado automaticamente através de GitHub Actions:
-
-1. **Execução Automática**: Toda segunda-feira às 00:00 UTC
-2. **Execução Manual**: Pode ser executada manualmente na aba "Actions" do GitHub
-3. **Execução por Push**: Também executa quando há commits em `src/` ou `docs/`
-
-### Métricas Rastreadas
-
-- ✅ Commits por autor e por semana
-- ✅ Linhas de código adicionadas/removidas
-- ✅ Arquivos modificados
-- ✅ Contribuições específicas em documentação
-- ✅ Visualizações gráficas (linha e pizza)
-
-### Para Professores
-
-Este relatório facilita a avaliação individual dos alunos, mostrando:
-- Distribuição do trabalho entre os membros
-- Consistência de contribuições ao longo do tempo
-- Participação em documentação vs. código
-- Padrões de atividade semanal
 
 ---
 
