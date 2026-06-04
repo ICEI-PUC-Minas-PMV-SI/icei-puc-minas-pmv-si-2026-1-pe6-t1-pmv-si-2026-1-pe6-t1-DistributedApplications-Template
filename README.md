@@ -1,4 +1,4 @@
-# TÍTULO DO PROJETO
+# GESTÃO DE CONDOMÍNIO
 
 `CURSO: Sistemas de Informação`
 
@@ -10,16 +10,16 @@ Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo de
 
 ## Integrantes
 
-* [Nome completo do aluno 1](docs/atas/aluno1.md)
-* [Nome completo do aluno 2](docs/atas/aluno2.md)
-* [Nome completo do aluno 3](docs/atas/aluno3.md)
-* [Nome completo do aluno 4](docs/atas/aluno4.md)
-* [Nome completo do aluno 5](docs/atas/aluno5.md)
-* [Nome completo do aluno 6](docs/atas/aluno6.md)
+* [Bruno Alfeu Mendes de Araújo](docs/atas/bruno.alfeu.md)
+* [Gabriel Amancio de Oliveira](docs/atas/gabriel.oliveira.md)
+* [Guilherme de Souza Mendonça Silva](docs/atas/guilherme.mendonca.md)
+* [Isaac Samuel de Carvalho](docs/atas/isaac.samuel.md)
+* [Yan Guimarães Martins](docs/atas/yan.martins.md)
+* [Matheus Godinho Blaselbauer](docs/atas/matheus.blaselbauer.md)
 
 ## Orientador
 
-* Nome completo do professor 1
+* Kleber Jacques Ferreira de Souza
 
 ## 📊 Relatório de Contribuições
 
