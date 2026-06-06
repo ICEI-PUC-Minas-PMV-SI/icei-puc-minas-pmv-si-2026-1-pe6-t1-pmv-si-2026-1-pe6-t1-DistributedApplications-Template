@@ -1,49 +1,70 @@
 # Introdução
 
-Texto descritivo com a visão geral do projeto abordado. Inclui o contexto, o problema, os objetivos, a justificativa e o público-alvo do projeto.
+O mercado de produtos e serviços para animais de estimação tem apresentado crescimento constante no Brasil nas últimas décadas. Segundo dados da Associação Brasileira da Indústria de Produtos para Animais de Estimação (ABINPET), o país está entre os maiores mercados pet do mundo, impulsionado pelo aumento do número de animais de estimação e pela crescente humanização desses animais no ambiente familiar. Esse cenário tem ampliado a demanda por serviços especializados, como banho, tosa e atendimento personalizado.Apesar desse crescimento, muitos estabelecimentos do setor ainda utilizam métodos manuais ou sistemas pouco integrados para o controle de agendamentos, cadastro de clientes e gestão de serviços, o que pode gerar falhas operacionais e dificuldades administrativas. Nesse contexto, a aplicação de tecnologias da informação, especialmente por meio de sistemas distribuídos, apresenta-se como uma alternativa para modernizar e integrar os processos internos, contribuindo para maior organização e eficiência na gestão de pet shops.
 
 ## Problema
-Nesse momento você deve apresentar o problema que a sua aplicação deve  resolver. No entanto, não é a hora de comentar sobre a aplicação.
+Pequenos e médios pet shops enfrentam dificuldades na organização de suas operações diárias, como controle de clientes, agendamentos de banho e tosa, registro de serviços e acompanhamento financeiro. Em muitos casos, essas informações são gerenciadas de forma manual ou por meio de ferramentas não integradas, como cadernos, planilhas e aplicativos de mensagens, o que pode gerar conflitos de horário, perda de dados e falhas na comunicação interna.
 
-Descreva também o contexto em que essa aplicação será usada, se  houver: empresa, tecnologias, etc. Novamente, descreva apenas o que de  fato existir, pois ainda não é a hora de apresentar requisitos  detalhados ou projetos.
-
-Nesse momento, o grupo pode optar por fazer uso  de ferramentas como Design Thinking, que permite um olhar de ponta a ponta para o problema.
-
-> **Links Úteis**:
-> - [Objetivos, Problema de pesquisa e Justificativa](https://medium.com/@versioparole/objetivos-problema-de-pesquisa-e-justificativa-c98c8233b9c3)
-> - [Matriz Certezas, Suposições e Dúvidas](https://medium.com/educa%C3%A7%C3%A3o-fora-da-caixa/matriz-certezas-suposi%C3%A7%C3%B5es-e-d%C3%BAvidas-fa2263633655)
-> - [Brainstorming](https://www.euax.com.br/2018/09/brainstorming/)
+Esse cenário é comum em estabelecimentos com equipe reduzida, onde o gestor acumula funções administrativas e operacionais. A falta de organização impacta diretamente na eficiência, qualidade do atendimento e na capacidade de controle dentro do pet shop.
 
 ## Objetivos
 
-Aqui você deve descrever os objetivos do trabalho indicando que o objetivo geral é desenvolver um software para solucionar o problema apresentado acima. 
+Desenvolver um sistema de gestão integrado para um pet shop, com o objetivo de otimizar e centralizar as principais atividades operacionais e administrativas do estabelecimento. O sistema visa proporcionar maior organização, eficiência e controle dos processos internos, contemplando o gerenciamento de agendamentos, cadastro de clientes e seus respectivos pets, registro de serviços prestados e controle financeiro. Dessa forma, busca-se contribuir para a melhoria do atendimento, apoio à tomada de decisões e aumento da produtividade do negócio por meio da utilização de recursos tecnológicos adequados.
 
-Apresente também alguns (pelo menos 2) objetivos específicos dependendo de onde você vai querer concentrar a sua prática investigativa, ou como você vai aprofundar no seu trabalho.
- 
-> **Links Úteis**:
-> - [Objetivo geral e objetivo específico: como fazer e quais verbos utilizar](https://blog.mettzer.com/diferenca-entre-objetivo-geral-e-objetivo-especifico/)
+#### Objetivos Específicos
+
+- Criar um módulo de agendamento para controle de horários de serviços como banho, tosa e demais atendimentos oferecidos pelo pet shop.
+- Desenvolver um sistema de cadastro de clientes, contendo informações pessoais e de contato dos responsáveis pelos animais.
+- Implementar um cadastro de pets, permitindo o registro de dados como nome, espécie, raça, idade e histórico de serviços realizados.
+- Garantir a organização, integridade e segurança das informações armazenadas no sistema.
 
 ## Justificativa
 
-Descreva a importância ou a motivação para trabalhar com esta aplicação que você escolheu. Indique as razões pelas quais você escolheu seus objetivos específicos ou as razões para aprofundar em certos aspectos do software.
+O setor pet brasileiro figura entre os maiores do mundo e vem crescendo de forma expressiva nos últimos anos. Segundo dados da Associação Brasileira da Indústria de Produtos para Animais de Estimação (Abinpet), o Brasil encerrou 2024 com faturamento de R$ 75,4 bilhões no segmento, alta de 9,6% frente ao ano anterior, com projeção de alcançar R$ 77,2 bilhões em 2025 (ABINPET; IPB, 2024). Em termos de população animal, o país reúne aproximadamente 160,9 milhões de pets, ocupando a terceira posição no ranking mundial, atrás apenas dos Estados Unidos e da China (CRMV-PB, 2024).
 
-O grupo de trabalho pode fazer uso de questionários, entrevistas e dados estatísticos, que podem ser apresentados, com o objetivo de esclarecer detalhes do problema que será abordado pelo grupo.
+Esse crescimento impulsiona a demanda por serviços especializados, como banho, tosa, veterinária e hotelaria, aumentando o volume de operações que os estabelecimentos precisam administrar no dia a dia. Ainda assim, grande parte dos pet shops segue operando de forma manual ou com ferramentas pouco integradas, recorrendo a cadernos, planilhas e aplicativos de mensagens para controlar agendamentos, cadastros e serviços. Esse modelo de gestão tende a gerar conflitos de horário, perda de histórico de atendimentos e sobrecarga sobre o gestor, que muitas vezes acumula tarefas administrativas e operacionais ao mesmo tempo (PETSHOPCONTROL, 2023).
 
-> **Links Úteis**:
-> - [Como montar a justificativa](https://guiadamonografia.com.br/como-montar-justificativa-do-tcc/)
+Do lado do cliente, a ausência de um sistema centralizado também se faz sentir: confirmações que não chegam, dificuldade em saber o status do serviço e atendimentos que dependem exclusivamente da disponibilidade telefônica do estabelecimento. Em um setor cada vez mais disputado, esses detalhes têm peso direto na retenção de clientes.
+
+O Pet Flow surge como resposta a esse cenário. Trata-se de uma aplicação distribuída que integra backend, interface web e mobile com o objetivo de centralizar as informações operacionais do pet shop em tempo real, permitindo que gestores e equipes acessem e atualizem dados de qualquer dispositivo. A escolha por uma arquitetura distribuída não é meramente técnica: ela reflete a realidade de um ambiente onde recepcionistas, tosadores e gestores precisam consultar e registrar informações simultaneamente, a partir de pontos distintos, o que torna inviável qualquer solução que não contemple essa natureza concorrente e distribuída das operações.
+
+Mais do que uma ferramenta de digitalização, o Pet Flow se propõe a reduzir o retrabalho administrativo e devolver ao gestor e à equipe mais tempo e atenção para o atendimento em si.
 
 ## Público-Alvo
 
-Descreva quem serão as pessoas que usarão a sua aplicação indicando os diferentes perfis. O objetivo aqui não é definir quem serão os clientes ou quais serão os papéis dos usuários na aplicação. A ideia é, dentro do possível, conhecer um pouco mais sobre o perfil dos usuários: conhecimentos prévios, relação com a tecnologia, relações
-hierárquicas, etc.
+### 1. Definição Geral
+O público-alvo do Pet Flow são pet shops que enfrentam dificuldade na organização de agendamento, controle de serviços (banho e tosa), gestão de clientes e acompanhamento da carga diária de trabalho. Gerando uma maior dificuldade no controle e gestão operacional, portando o Pet Flow busca centralizar as informações e oferecer um controle muito mais simplificado para os pet shops.
 
-Adicione informações sobre o público-alvo por meio de uma descrição textual, diagramas de personas e mapa de stakeholders.
+### 2. Segmentação
 
-> **Links Úteis**:
-> - [Público-alvo](https://blog.hotmart.com/pt-br/publico-alvo/)
-> - [Como definir o público alvo](https://exame.com/pme/5-dicas-essenciais-para-definir-o-publico-alvo-do-seu-negocio/)
-> - [Público-alvo: o que é, tipos, como definir seu público e exemplos](https://klickpages.com.br/blog/publico-alvo-o-que-e/)
-> - [Qual a diferença entre público-alvo e persona?](https://rockcontent.com/blog/diferenca-publico-alvo-e-persona/)
+#### 2.1 Segmentação Firmográfica (B2B)
+- Tipo de empresa: Pet Shop
+- Porte: Qualquer porte de empresa (pequeno, médio e grande)
+- Estrutura atual: Gestão manual ou uso de planilhas
+
+#### 2.2 Segmentação Comportamental
+- Usa WhatsApp ou telefone para agendamentos
+- Possui agenda física ou planilha Excel
+- Não possui dashboard operacional
+- Tem dificuldade em visualizar:
+  - Quantos atendimentos faltam no dia
+  - Próximo atendimento
+  - Serviços já concluídos
+- Perde tempo com retrabalho administrativo
+
+#### 2.3 Segmentação Psicográfica
+- Empresário prático
+- Focado em produtividade
+- Busca organização e previsibilidade
+- Sensível a custo, mas valoriza eficiência
+
+### 3. Personas
+
+### 3.1 Isabella Rocha
+![Persona 1](img/persona_01.png)
+
+### 3.2 Carlos Mendes
+![Persona 2](img/persona_02.png)
 
 # Especificações do Projeto
 
@@ -55,30 +76,23 @@ As tabelas que se seguem apresentam os requisitos funcionais e não funcionais q
 
 |ID    | Descrição do Requisito  | Prioridade |
 |------|-----------------------------------------|----|
-|RF-001| Permitir que o usuário cadastre tarefas | ALTA | 
-|RF-002| Emitir um relatório de tarefas no mês   | MÉDIA |
+|RF-001| Cadastro e login de usuários | ALTA |
+|RF-002| Cadastro, edição e exclusão de clientes  | ALTA |
+|RF-003| Cadastro, edição e exclusão de pets  | ALTA |
+|RF-004| Cadastro, edição e exclusão de serviços | ALTA |
+|RF-005| Realizar, editar e cancelar agendamentos | ALTA |
+|RF-006| Controle de entrada e saída de estoque   | MÉDIA |
+|RF-007| Registro de receitas e despesas | MÉDIA |
 
 ### Requisitos não Funcionais
 
 |ID     | Descrição do Requisito  |Prioridade |
 |-------|-------------------------|----|
-|RNF-001| O sistema deve ser responsivo para rodar em um dispositivos móvel | MÉDIA | 
-|RNF-002| Deve processar requisições do usuário em no máximo 3s |  BAIXA | 
-
-Com base nas Histórias de Usuário, enumere os requisitos da sua solução. Classifique esses requisitos em dois grupos:
-
-- [Requisitos Funcionais
- (RF)](https://pt.wikipedia.org/wiki/Requisito_funcional):
- correspondem a uma funcionalidade que deve estar presente na
-  plataforma (ex: cadastro de usuário).
-- [Requisitos Não Funcionais
-  (RNF)](https://pt.wikipedia.org/wiki/Requisito_n%C3%A3o_funcional):
-  correspondem a uma característica técnica, seja de usabilidade,
-  desempenho, confiabilidade, segurança ou outro (ex: suporte a
-  dispositivos iOS e Android).
-Lembre-se que cada requisito deve corresponder à uma e somente uma
-característica alvo da sua solução. Além disso, certifique-se de que
-todos os aspectos capturados nas Histórias de Usuário foram cobertos.
+|RNF-001| O sistema deve ser desenvolvido utilizando uma arquitetura de microserviços (ou módulos desacoplados) para permitir atualizações independentes de cada componente | ALTA | 
+|RNF-002|O sistema deve garantir a segurança das informações através da criptografia de dados sensíveis e assegurar a disponibilidade do serviço para os usuários finais |  ALTA | 
+|RNF-003| A interface deve ser totalmente responsiva, garantindo a mesma experiência de usuário em resoluções de desktop, tablets e smartphones |  MÉDIA | 
+|RNF-004| O acesso às funcionalidades do sistema deve ser restrito através de login e senha para cada tipo de usuário |  ALTA | 
+|RNF-005| As respostas das consultas devem ser exibidas em até 5 segundos, caso o processamento exceda esse tempo irá exibir uma mensagem de erro  |  MÉDIA | 
 
 ## Restrições
 
@@ -86,32 +100,215 @@ O projeto está restrito pelos itens apresentados na tabela a seguir.
 
 |ID| Restrição                                             |
 |--|-------------------------------------------------------|
-|01| O projeto deverá ser entregue até o final do semestre |
-|02| Não pode ser desenvolvido um módulo de backend        |
-
-Enumere as restrições à sua solução. Lembre-se de que as restrições geralmente limitam a solução candidata.
-
-> **Links Úteis**:
-> - [O que são Requisitos Funcionais e Requisitos Não Funcionais?](https://codificar.com.br/requisitos-funcionais-nao-funcionais/)
-> - [O que são requisitos funcionais e requisitos não funcionais?](https://analisederequisitos.com.br/requisitos-funcionais-e-requisitos-nao-funcionais-o-que-sao/)
+| 01 | O projeto deverá ser desenvolvido e entregue dentro do prazo definido pelo cronograma acadêmico da disciplina, até o final do semestre letivo.                                              |
 
 # Catálogo de Serviços
 
-Descreva aqui todos os serviços que serão disponibilizados pelo seu projeto, detalhando suas características e funcionalidades.
+## 1. Autenticação de Usuários
 
-# Arquitetura da Solução
+**Descrição**
+Responsável por permitir que funcionários da clínica se cadastrem e acessem o sistema, garantindo acesso às funcionalidades de acordo com seu perfil.
 
-Definição de como o software é estruturado em termos dos componentes que fazem parte da solução e do ambiente de hospedagem da aplicação.
+**Funcionalidades**
 
-![arq](https://github.com/user-attachments/assets/b9402e05-8445-47c3-9d47-f11696e38a3d)
+* Cadastro de novos usuários vinculados à clínica
+* Autenticação por meio de e-mail e senha
+* Controle de acesso ao sistema conforme grau de autorização
 
+---
+
+## 2. Gestão de Clientes (Tutores)
+
+**Descrição**
+Permite o gerenciamento das informações dos tutores, que são os responsáveis pelos pets atendidos na clínica.
+
+**Funcionalidades**
+
+* Cadastro de novos tutores
+* Edição e exclusão de informações cadastrais
+* Consulta de tutores cadastrados
+
+---
+
+## 3. Gestão de Pets
+
+**Descrição**
+Cadastro e gerenciamento dos pets vinculados aos tutores. Permite registrar informações relevantes sobre os animais para facilitar o atendimento.
+
+**Funcionalidades**
+
+* Cadastro de pets associados a um tutor
+* Edição e exclusão das informações do pet
+* Consulta de dados do animal
+
+---
+
+## 4. Gestão de Serviços
+
+**Descrição**
+Permite o cadastro e gerenciamento dos serviços oferecidos pelo pet shop, possibilitando organizar os atendimentos disponíveis para agendamento.
+
+**Funcionalidades**
+
+* Cadastro de serviços oferecidos pela clínica
+* Definição de preço, descrição e duração estimada do serviço
+* Edição, ativação ou desativação dos serviços cadastrados
+
+---
+
+## 5. Agendamento de Atendimentos
+
+**Descrição**
+Gerenciamento dos agendamentos realizados para os pets. Permite organizar os horários de atendimento e acompanhar o status de cada agendamento.
+
+**Funcionalidades**
+
+* Criação de novos agendamentos
+* Associação de pet, tutor, serviço e profissional responsável
+* Alteração, cancelamento ou atualização do status do agendamento
+
+---
+
+## 6. Controle de Estoque
+
+**Descrição**
+Permite o controle dos produtos utilizados, auxiliando na gestão das quantidades disponíveis e na reposição de itens necessários.
+
+**Funcionalidades**
+
+* Cadastro de produtos no sistema
+* Registro de entradas e saídas de produtos no estoque
+* Consulta do estoque disponível
+
+---
+
+## 7. Gestão Financeira
+
+**Descrição**
+Responsável pelo registro e acompanhamento das movimentações financeiras da clínica, permitindo controlar receitas provenientes de serviços e despesas operacionais.
+
+**Funcionalidades**
+
+* Registro de receitas e despesas da clínica
+* Consulta do histórico de movimentações financeiras
+* Atualização do status de pagamento das transações
+
+---
+### 12. Design do Sistema:
+``` mermaid
+%%{init: {'theme':'base','themeVariables':{'background':'#0F172A'}}}%%
+flowchart LR
+
+subgraph CLIENTS["💻 Clients"]
+direction TB
+WEB["Web (React)"]
+MOBILE["Clinic Mobile App (React Native)"]
+end
+
+subgraph BACKEND["⚙️ Backend Rest (Node.js)"]
+direction TB
+API["API Gateway"]
+
+subgraph REALTIME["⚡ Backend Realtime (Websocket)"]
+WS["WebSocket Gateway"]
+end
+
+subgraph SERVICES["🛠️ Services"]
+direction TB
+CLINIC_SERVICE["Clinic"]
+CUSTOMER_SERVICE["Owners & Pets"]
+SCHEDULE["Scheduling"]
+FINANCIAL["Financial / Payments"]
+end
+
+WEBHOOK["Stripe Webhook"]
+end
+
+subgraph DATA["🗄️ Database (Supabase)"]
+direction LR
+SERVICE_DB[(SERVICE)]
+CLINIC_DB[(CLINIC)]
+CUSTOMER_DB[(CUSTOMER)]
+end
+
+subgraph EXTERNAL["🌐 External Services"]
+STRIPE["Stripe API"]
+end
+
+WEB --> API
+MOBILE --> API
+
+WEB <-->|WSS| WS
+MOBILE <-->|WSS| WS
+
+API --> CLINIC_SERVICE
+API --> CUSTOMER_SERVICE
+API --> SCHEDULE
+API --> FINANCIAL
+
+CLINIC_SERVICE --> CLINIC_DB
+CUSTOMER_SERVICE --> CUSTOMER_DB
+FINANCIAL --> SERVICE_DB
+
+SCHEDULE --> WS
+FINANCIAL --> WS
+
+FINANCIAL -->|Create Checkout| STRIPE
+STRIPE -->|Payment Event| WEBHOOK
+WEBHOOK --> FINANCIAL
+
+FINANCIAL -->|Direct Payment| SERVICE_DB
+
+%% Styles
+style CLIENTS fill:#334155,stroke:#1E40AF,color:#E5E7EB
+style BACKEND fill:#1F2937,stroke:#475569,color:#E5E7EB
+style REALTIME fill:#1E3A8A,stroke:#1E40AF,color:#E5E7EB
+style SERVICES fill:#1E40AF,stroke:#1E3A8A,color:#E5E7EB
+style DATA fill:#111827,stroke:#1E293B,color:#E5E7EB
+style EXTERNAL fill:#4338CA,stroke:#312E81,color:#E5E7EB
+
+style WEB fill:#2563EB,color:#fff
+style MOBILE fill:#2563EB,color:#fff
+style API fill:#0EA5E9,color:#fff
+style WS fill:#FBBF24,color:#000
+
+style CLINIC_SERVICE fill:#7C3AED,color:#fff
+style CUSTOMER_SERVICE fill:#16A34A,color:#fff
+style SCHEDULE fill:#0284C7,color:#fff
+style FINANCIAL fill:#DC2626,color:#fff
+
+style WEBHOOK fill:#FACC15,color:#000
+style STRIPE fill:#635BFF,color:#fff
+
+style SERVICE_DB fill:#64748B,color:#fff
+style CLINIC_DB fill:#64748B,color:#fff
+style CUSTOMER_DB fill:#64748B,color:#fff
+
+linkStyle default stroke:#60A5FA,stroke-width:2px
+```
 
 ## Tecnologias Utilizadas
 
-Descreva aqui qual(is) tecnologias você vai usar para resolver o seu problema, ou seja, implementar a sua solução. Liste todas as tecnologias envolvidas, linguagens a serem utilizadas, serviços web, frameworks, bibliotecas, IDEs de desenvolvimento, e ferramentas.
+O desenvolvimento do sistema Pet Flow será realizado utilizando tecnologias voltadas para aplicações web e mobile, permitindo a criação de uma plataforma acessível em diferentes dispositivos e capaz de centralizar as informações operacionais do pet shop.A interface web será desenvolvida utilizando HTML, CSS e JavaScript, com o apoio da biblioteca React, responsável pela construção da interface do usuário por meio de componentes reutilizáveis e pela criação de uma experiência mais dinâmica e interativa.Para a aplicação mobile, será utilizado o framework React Native, que permite o desenvolvimento de aplicativos móveis utilizando JavaScript. A versão mobile irá reutilizar o mesmo backend da aplicação web, permitindo que ambas as plataformas compartilhem a mesma lógica de negócio e acesso aos dados do sistema.O desenvolvimento do código será realizado utilizando a IDE Visual Studio Code, amplamente utilizada no desenvolvimento de aplicações web. Para o controle de versões e gerenciamento do código-fonte será utilizado o GitHub, possibilitando o acompanhamento das alterações realizadas durante o desenvolvimento do projeto.Essa combinação de tecnologias permite a construção de uma aplicação moderna, modular e acessível, facilitando a manutenção do sistema e possibilitando a integração entre as versões web e mobile do Pet Flow.
 
-Apresente também uma figura explicando como as tecnologias estão relacionadas ou como uma interação do usuário com o sistema vai ser conduzida, por onde ela passa até retornar uma resposta ao usuário.
+![Fluxo Tecnologias](img/Fluxo-Tecnologias.png)
 
 ## Hospedagem
+A hospedagem do sistema Pet Flow será realizada utilizando serviços de computação em nuvem com planos gratuitos, adequados ao contexto do projeto.
+O frontend da aplicação será hospedado na plataforma Vercel, permitindo que os usuários acessem o sistema por meio do navegador de forma rápida e segura.
+O backend da API REST, responsável pelas regras de negócio e pela comunicação com o banco de dados, também será hospedado na Render, buscando manter todo o sistema unificado em uma mesma infraestrutura.
+O banco de dados será hospedado no Supabase, um serviço gerenciado que oferece banco PostgreSQL, autenticação e outras funcionalidades úteis para o desenvolvimento da aplicação.
+Todo o código do projeto será armazenado e versionado no GitHub, permitindo controle de versões, colaboração entre os membros da equipe e atualização contínua da aplicação.
+Essa arquitetura permite que o sistema funcione de forma distribuída, escalável e acessível pela internet, possibilitando que diferentes usuários utilizem o sistema simultaneamente.
 
-Explique como a hospedagem e o lançamento da plataforma foi feita.
+## Referência
+Introdução
+- https://abinpet.org.br/dados-de-mercado
+- https://www.abre.org.br/inovacao/mercado-pet-movimenta-r-754-bilhoes-em-2024-e-segue-em-expansao-no-brasil
+- https://www.abre.org.br/inovacao/mercado-pet-movimenta-r-754-bilhoes-em-2024-e-segue-em-expansao-no-brasil
+- https://zipdo.co/brazil-pet-industry-statistics/
+- https://mermaid.js.org/intro/syntax-reference.html
+- ABINPET; IPB. *Release 3º Trimestre 2024*. Disponível em: https://www.gov.br/agricultura/pt-br/assuntos/camaras-setoriais-tematicas/documentos/camaras-setoriais/animais-e-estimacao/2024/41a-ro-05-11-2024/release_3trimestre_abinpet_ipb_2024.pdf. Acesso em: mar. 2026.
+- CRMV-PB. *Brasil ocupa o 3º lugar no ranking mundial de países com mais animais domésticos*. Disponível em: https://www.crmvpb.org.br/29077-2/. Acesso em: mar. 2026.
+- PETSHOPCONTROL. *7 dificuldades do empreendedor no mercado pet*. Disponível em: https://www.petshopcontrol.com.br/blog/dificuldades-empreendedor-mercado-pet/. Acesso em: mar. 2026.
+- https://archive.org/details/sommerville-engenharia-de-software-10e

@@ -1,0 +1,35 @@
+.header {
+  height: 56px;
+  background-color: var(--color-bg-sidebar);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-2xl);
+}
+
+.menuBtn {
+  display: none;
+  background: none;
+  color: var(--color-text-primary);
+  padding: var(--spacing-xs);
+  border-radius: var(--radius-md);
+  align-items: center;
+  justify-content: center;
+  transition: background var(--transition-fast);
+}
+
+.menuBtn:hover {
+  background-color: var(--color-bg-main);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+@media (max-width: 768px) {
+  .menuBtn {
+    display: flex;
+  }
+}

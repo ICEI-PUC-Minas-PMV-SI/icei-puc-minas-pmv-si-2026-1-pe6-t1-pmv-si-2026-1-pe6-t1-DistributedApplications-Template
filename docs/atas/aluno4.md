@@ -1,25 +1,25 @@
-# ATA de Acompanhamento - Nome completo do aluno 4
+# ATA de Acompanhamento - LUCAS SOARES DOS REIS
 
 ## Registro de Atividades Semanais
 
 | Período | Microfundamento | Estudou? | Atividade Prevista | Atividade Realizada |
 |:-------:|:---------------:|:--------:|:------------------:|:-------------------:|
-| 09/02 - 15/02 | Gestão de Serviços de TI - Unidade 1 | ⬜ |  |  |
-| 16/02 - 22/02 | Gestão de Serviços de TI - Unidade 2 | ⬜ |  |  |
-| 23/02 - 01/03 | Arquitetura de Software Distribuído - Unidade 1 e 2 | ⬜ |  |  |
-| 02/03 - 08/03 | Arquitetura de Software Distribuído - Unidade 3 | ⬜ |  |  |
-| 09/03 - 15/03 | APIs e Web Services - Unidade 1 | ⬜ |  |  |
-| 16/03 - 22/03 | APIs e Web Services - Unidade 2 | ⬜ |  |  |
-| 23/03 - 29/03 | APIs e Web Services - Unidade 2 | ⬜ |  |  |
-| 30/03 - 05/04 | Recuperação de Informação na Web e Redes Sociais - Unidade 1 | ⬜ |  |  |
-| 06/04 - 12/04 | Recuperação de Informação na Web e Redes Sociais - Unidade 2 | ⬜ |  |  |
-| 13/04 - 19/04 | Computação Ubíqua e Pervasiva e IoT - Unidade 1 | ⬜ |  |  |
-| 20/04 - 26/04 | Computação Ubíqua e Pervasiva e IoT - Unidade 2 | ⬜ |  |  |
-| 27/04 - 03/05 | Desenvolvimento de Aplicações Móveis - Unidade 1 | ⬜ |  |  |
-| 04/05 - 10/05 | Desenvolvimento de Aplicações Móveis - Unidade 2 | ⬜ |  |  |
-| 11/05 - 17/05 | Desenvolvimento de Aplicações Móveis - Unidade 2 | ⬜ |  |  |
-| 18/05 - 24/05 | Fundamentos de Projeto e Análise de Algoritmos - Unidade 1 | ⬜ |  |  |
-| 25/05 - 31/05 | Fundamentos de Projeto e Análise de Algoritmos - Unidade 2 | ⬜ |  |  |
+| 09/02 - 15/02 | Gestão de Serviços de TI - Unidade 1 | ✅ | Realização dos microfundamentos /Divisão do grupo e decisão do tema |Realização dos microfundamentos /Divisão do grupo e decisão do tema
+| 16/02 - 22/02 | Gestão de Serviços de TI - Unidade 2 | ✅ | Realização dos microfundamentos /Divisão do grupo e decisão do tema |Realização dos microfundamentos /Divisão do grupo e decisão do tema
+| 23/02 - 01/03 | Arquitetura de Software Distribuído - Unidade 1 e 2 | ✅ | Criação do tópico de "Introdução" e dos "Requisitos Funcionais", sendo os requisitos funcionais elaborados com a colaboração de todo o grupo. | Criação do tópico de "Introdução" e dos "Requisitos Funcionais", sendo os requisitos funcionais elaborados com a colaboração de todo o grupo. | 
+| 02/03 - 08/03 | Arquitetura de Software Distribuído - Unidade 3 | ✅ | Criação dos tópicos "Tecnologias Utilizadas" e "Hospedagem" realizada individualmente, e "Restrições" desenvolvida com a ajuda de Rafael Silva. |  Criação dos tópicos "Tecnologias Utilizadas" e "Hospedagem" realizada individualmente, e "Restrições" desenvolvida com a ajuda de Rafael Silva. |
+| 09/03 - 15/03 | APIs e Web Services - Unidade 1 | ✅ | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. |
+| 16/03 - 22/03 | APIs e Web Services - Unidade 2 | ✅ | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. |
+| 23/03 - 29/03 | APIs e Web Services - Unidade 2 | ✅ | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. |
+| 30/03 - 05/04 | Recuperação de Informação na Web e Redes Sociais - Unidade 1 | ✅ | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. |
+| 06/04 - 12/04 | Recuperação de Informação na Web e Redes Sociais - Unidade 2 |✅ | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. | Realização do estudo do microfundamento e desenvolvimento da API dos serviços de cadastro, atualização e exclusão de pets e vacinas, além da criação conjunta com o Rafael da API de clínica e da execução dos testes para documentação. |
+| 13/04 - 19/04 | Computação Ubíqua e Pervasiva e IoT - Unidade 1 | ✅ |Realização do estudo dos microfundamentos e desenvolvimento do front-end conectado à API criada na última etapa, contemplando os serviços de clínica e pets.  | Realização do estudo dos microfundamentos e desenvolvimento do front-end conectado à API criada na última etapa, contemplando os serviços de clínica e pets. |
+| 20/04 - 26/04 | Computação Ubíqua e Pervasiva e IoT - Unidade 2 | ✅ | Realização do estudo dos microfundamentos e desenvolvimento do front-end conectado à API criada na última etapa, contemplando os serviços de clínica e pets. | Realização do estudo dos microfundamentos e desenvolvimento do front-end conectado à API criada na última etapa, contemplando os serviços de clínica e pets. |
+| 27/04 - 03/05 | Desenvolvimento de Aplicações Móveis - Unidade 1 | ✅ | Realização do estudo dos microfundamentos e desenvolvimento do front-end conectado à API criada na última etapa, contemplando os serviços de clínica e pets. | Realização do estudo dos microfundamentos e desenvolvimento do front-end conectado à API criada na última etapa, contemplando os serviços de clínica e pets. |
+| 04/05 - 10/05 | Desenvolvimento de Aplicações Móveis - Unidade 2 | ✅ | Realização do estudo dos microfundamentos e desenvolvimento do front-end conectado à API criada na última etapa, contemplando os serviços de clínica e pets. | Realização do estudo dos microfundamentos e desenvolvimento do front-end conectado à API criada na última etapa, contemplando os serviços de clínica e pets. |
+| 11/05 - 17/05 | Desenvolvimento de Aplicações Móveis - Unidade 2 | ✅ | Realização do estudo dos microfundamentos e desenvolvimento mobile conectado à API, contemplando os serviços de clínica e pets. | Realização do estudo dos microfundamentos e desenvolvimento mobile conectado à API, contemplando os serviços de clínica e pets. |
+| 18/05 - 24/05 | Fundamentos de Projeto e Análise de Algoritmos - Unidade 1 | ✅ | Realização do estudo dos microfundamentos e desenvolvimento mobile conectado à API, contemplando os serviços de clínica e pets. | Realização do estudo dos microfundamentos e desenvolvimento mobile conectado à API, contemplando os serviços de clínica e pets. |
+| 25/05 - 31/05 | Fundamentos de Projeto e Análise de Algoritmos - Unidade 2 | ✅ | Realização do estudo dos microfundamentos e desenvolvimento mobile conectado à API, contemplando os serviços de clínica e pets. | Realização do estudo dos microfundamentos e desenvolvimento mobile conectado à API, contemplando os serviços de clínica e pets. |
 | 01/06 - 07/06 |  | ⬜ |  |  |
 | 08/06 - 14/06 |  | ⬜ |  |  |
 

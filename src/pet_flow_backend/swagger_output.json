@@ -1,0 +1,2416 @@
+{
+  "swagger": "2.0",
+  "info": {
+    "title": "Pet Flow API",
+    "description": "Documentação oficial da API do sistema Pet Flow para gestão de pet shops. Inclui módulos de Autenticação, Clientes (Tutores), Pets, Vacinas, Produtos, Gestão Financeira e Agendamentos.",
+    "version": "1.2.0"
+  },
+  "host": "localhost:3000",
+  "basePath": "/api/v1",
+  "tags": [
+    {
+      "name": "Autenticação",
+      "description": "Gestão de acesso e registro de funcionários"
+    },
+    {
+      "name": "Financeiro",
+      "description": "Controle de transações financeiras e fluxo de caixa"
+    },
+    {
+      "name": "Agendamentos",
+      "description": "Gestão de agendamentos de atendimento"
+    },
+    {
+      "name": "Serviços",
+      "description": "Cadastro e gestão de serviços oferecidos pelo pet shop"
+    },
+    {
+      "name": "Clínica",
+      "description": "Gestão de informações da clínica"
+    },
+    {
+      "name": "Funcionário",
+      "description": "Gestão de funcionários"
+    },
+    {
+      "name": "Pet",
+      "description": "Gestão de pets"
+    },
+    {
+      "name": "Tutor",
+      "description": "Gestão de tutores"
+    },
+    {
+      "name": "Vacina",
+      "description": "Gestão de vacinas"
+    },
+    {
+      "name": "Produto",
+      "description": "Gestão de produtos"
+    }
+  ],
+  "schemes": [
+    "http"
+  ],
+  "securityDefinitions": {
+    "bearerAuth": {
+      "type": "apiKey",
+      "name": "Authorization",
+      "in": "header",
+      "description": "Insira o token Bearer, ex: Bearer {token}"
+    }
+  },
+  "paths": {
+    "/auth/login": {
+      "post": {
+        "tags": [
+          "Autenticação"
+        ],
+        "description": "Realiza o login de um funcionário na plataforma.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Credenciais de acesso",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/LoginRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Autenticado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/AuthResponse"
+            }
+          },
+          "401": {
+            "description": "Credenciais inválidas"
+          },
+          "default": {
+            "description": ""
+          }
+        }
+      }
+    },
+    "/auth/register": {
+      "post": {
+        "tags": [
+          "Autenticação"
+        ],
+        "description": "Registra um novo funcionário vinculado a uma clínica.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados do novo funcionário",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/RegisterRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Funcionário registrado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/AuthResponse"
+            }
+          },
+          "400": {
+            "description": "Dados inválidos ou e-mail já em uso"
+          },
+          "default": {
+            "description": ""
+          }
+        }
+      }
+    },
+    "/auth/refresh": {
+      "post": {
+        "description": "",
+        "responses": {
+          "default": {
+            "description": ""
+          }
+        }
+      }
+    },
+    "/clinic/": {
+      "get": {
+        "tags": [
+          "Clínica"
+        ],
+        "description": "Lista todas as clínicas cadastradas.",
+        "responses": {
+          "200": {
+            "description": "Lista de clínicas recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/ClinicResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Clínica"
+        ],
+        "description": "Cria uma nova clínica.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados da nova clínica",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ClinicCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Clínica criada com sucesso",
+            "schema": {
+              "$ref": "#/definitions/ClinicResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/clinic/{id}": {
+      "get": {
+        "tags": [
+          "Clínica"
+        ],
+        "description": "Busca uma clínica pelo ID.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Clínica encontrada",
+            "schema": {
+              "$ref": "#/definitions/ClinicResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Clínica não encontrada"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Clínica"
+        ],
+        "description": "Atualiza os dados de uma clínica existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados da clínica",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ClinicCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Clínica atualizada com sucesso",
+            "schema": {
+              "$ref": "#/definitions/ClinicResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Clínica"
+        ],
+        "description": "Remove permanentemente uma clínica.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Clínica excluída com sucesso"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/employee/": {
+      "get": {
+        "tags": [
+          "Funcionário"
+        ],
+        "description": "Lista todos os funcionários cadastrados.",
+        "responses": {
+          "200": {
+            "description": "Lista de funcionários recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/EmployeeResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Funcionário"
+        ],
+        "description": "Cria um novo funcionário.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados do novo funcionário",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/EmployeeCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Funcionário criado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/EmployeeResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/employee/me": {
+      "get": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "authorization",
+            "in": "header",
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/employee/clinic/{clinicId}": {
+      "get": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "clinicId",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/employee/{id}": {
+      "get": {
+        "tags": [
+          "Funcionário"
+        ],
+        "description": "Busca um funcionário pelo ID.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Funcionário encontrado",
+            "schema": {
+              "$ref": "#/definitions/EmployeeResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Funcionário não encontrado"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Funcionário"
+        ],
+        "description": "Atualiza os dados de um funcionário existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados do funcionário",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/EmployeeCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Funcionário atualizado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/EmployeeResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Funcionário"
+        ],
+        "description": "Remove permanentemente um funcionário.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Funcionário excluído com sucesso"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/financial/all": {
+      "get": {
+        "tags": [
+          "Financeiro"
+        ],
+        "description": "Lista todas as transações financeiras filtradas por clínica e opcionalmente por funcionário.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Filtros de busca",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/FinancialListRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Lista de transações recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/FinancialResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/financial/detail": {
+      "get": {
+        "tags": [
+          "Financeiro"
+        ],
+        "description": "Obtém os detalhes de uma transação financeira específica.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Identificadores da transação",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/FinancialGetRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Detalhes da transação",
+            "schema": {
+              "$ref": "#/definitions/FinancialResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Transação não encontrada ou acesso não autorizado"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/financial/": {
+      "post": {
+        "tags": [
+          "Financeiro"
+        ],
+        "description": "Cria um novo registro de transação financeira.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados da nova transação",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/FinancialCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Transação criada com sucesso",
+            "schema": {
+              "$ref": "#/definitions/FinancialResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Financeiro"
+        ],
+        "description": "Atualiza os dados de uma transação financeira existente.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados da transação",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/FinancialUpdateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Transação atualizada com sucesso",
+            "schema": {
+              "$ref": "#/definitions/FinancialResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Financeiro"
+        ],
+        "description": "Remove permanentemente uma transação financeira.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Identificadores para exclusão",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/FinancialGetRequest"
+            }
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Excluido com sucesso sem conteudo"
+          },
+          "400": {
+            "description": "Falha na exclusao ou acesso negado"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/pet/": {
+      "get": {
+        "tags": [
+          "Pet"
+        ],
+        "description": "Lista todos os pets cadastrados.",
+        "responses": {
+          "200": {
+            "description": "Lista de pets recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/PetResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Pet"
+        ],
+        "description": "Cria um novo pet.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados do novo pet",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/PetCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Pet criado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/PetResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/pet/{id}": {
+      "get": {
+        "tags": [
+          "Pet"
+        ],
+        "description": "Busca um pet pelo ID.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Pet encontrado",
+            "schema": {
+              "$ref": "#/definitions/PetResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Pet não encontrado"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Pet"
+        ],
+        "description": "Atualiza os dados de um pet existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados do pet",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/PetCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Pet atualizado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/PetResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Pet"
+        ],
+        "description": "Remove permanentemente um pet.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Pet excluído com sucesso"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/product/": {
+      "get": {
+        "tags": [
+          "Produto"
+        ],
+        "description": "Lista todos os produtos cadastrados.",
+        "responses": {
+          "200": {
+            "description": "Lista de produtos recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/ProductResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Produto"
+        ],
+        "description": "Cria um novo produto.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados do novo produto",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ProductCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Produto criado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/ProductResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/product/{id}": {
+      "get": {
+        "tags": [
+          "Produto"
+        ],
+        "description": "Busca um produto pelo ID.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Produto encontrado",
+            "schema": {
+              "$ref": "#/definitions/ProductResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Produto não encontrado"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Produto"
+        ],
+        "description": "Atualiza os dados de um produto existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados do produto",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ProductCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Produto atualizado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/ProductResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Produto"
+        ],
+        "description": "Remove permanentemente um produto.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Produto excluído com sucesso"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/scheduling/": {
+      "get": {
+        "tags": [
+          "Agendamentos"
+        ],
+        "description": "Lista todos os agendamentos cadastrados.",
+        "responses": {
+          "200": {
+            "description": "Lista de agendamentos recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/SchedulingResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Erro interno do servidor"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Agendamentos"
+        ],
+        "description": "Cria um novo agendamento.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados do agendamento",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/SchedulingCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Agendamento criado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/SchedulingResponse"
+            }
+          },
+          "400": {
+            "description": "Dados inválidos para criação"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Erro interno do servidor"
+          }
+        }
+      }
+    },
+    "/scheduling/{id}": {
+      "get": {
+        "tags": [
+          "Agendamentos"
+        ],
+        "description": "Busca um agendamento pelo identificador.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "description": "ID do agendamento"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Agendamento encontrado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/SchedulingResponse"
+            }
+          },
+          "400": {
+            "description": "Parâmetros inválidos"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Agendamento não encontrado"
+          },
+          "500": {
+            "description": "Erro interno do servidor"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Agendamentos"
+        ],
+        "description": "Atualiza um agendamento existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "description": "ID do agendamento"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados do agendamento",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/SchedulingUpdateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Agendamento atualizado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/SchedulingResponse"
+            }
+          },
+          "400": {
+            "description": "Dados inválidos para atualização"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Agendamento não encontrado"
+          },
+          "500": {
+            "description": "Erro interno do servidor"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Agendamentos"
+        ],
+        "description": "Remove um agendamento existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string",
+            "description": "ID do agendamento"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Agendamento removido com sucesso"
+          },
+          "400": {
+            "description": "Parâmetros inválidos"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Agendamento não encontrado"
+          },
+          "500": {
+            "description": "Erro interno do servidor"
+          }
+        }
+      }
+    },
+    "/service/": {
+      "get": {
+        "tags": [
+          "Serviços"
+        ],
+        "description": "Lista todos os serviços disponíveis.",
+        "responses": {
+          "200": {
+            "description": "Lista de serviços recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/ServiceResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Serviços"
+        ],
+        "description": "Cria um novo serviço.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados do novo serviço",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ServiceCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Serviço criado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/ServiceResponse"
+            }
+          },
+          "400": {
+            "description": "Dados inválidos"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/service/{id}": {
+      "get": {
+        "tags": [
+          "Serviços"
+        ],
+        "description": "Busca um serviço pelo ID.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Serviço encontrado",
+            "schema": {
+              "$ref": "#/definitions/ServiceResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Serviço não encontrado"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Serviços"
+        ],
+        "description": "Atualiza os dados de um serviço existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados do serviço",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/ServiceUpdateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Serviço atualizado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/ServiceResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Serviço não encontrado"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Serviços"
+        ],
+        "description": "Remove permanentemente um serviço.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Serviço excluído com sucesso"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Serviço não encontrado"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/tutor/": {
+      "get": {
+        "tags": [
+          "Tutor"
+        ],
+        "description": "Lista todos os tutores cadastrados.",
+        "responses": {
+          "200": {
+            "description": "Lista de tutores recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/TutorResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Tutor"
+        ],
+        "description": "Cria um novo tutor.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados do novo tutor",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/TutorCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Tutor criado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/TutorResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/tutor/{id}": {
+      "get": {
+        "tags": [
+          "Tutor"
+        ],
+        "description": "Busca um tutor pelo ID.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Tutor encontrado",
+            "schema": {
+              "$ref": "#/definitions/TutorResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Tutor não encontrado"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Tutor"
+        ],
+        "description": "Atualiza os dados de um tutor existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados do tutor",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/TutorCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Tutor atualizado com sucesso",
+            "schema": {
+              "$ref": "#/definitions/TutorResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Tutor"
+        ],
+        "description": "Remove permanentemente um tutor.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Tutor excluído com sucesso"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/vaccine/": {
+      "get": {
+        "tags": [
+          "Vacina"
+        ],
+        "description": "Lista todas as vacinas cadastradas.",
+        "responses": {
+          "200": {
+            "description": "Lista de vacinas recuperada com sucesso",
+            "schema": {
+              "type": "object",
+              "properties": {
+                "type": {
+                  "type": "string",
+                  "example": "array"
+                },
+                "items": {
+                  "$ref": "#/definitions/VaccineResponse"
+                }
+              },
+              "xml": {
+                "name": "main"
+              }
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "post": {
+        "tags": [
+          "Vacina"
+        ],
+        "description": "Cria uma nova vacina.",
+        "parameters": [
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados da nova vacina",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/VaccineCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "201": {
+            "description": "Vacina criada com sucesso",
+            "schema": {
+              "$ref": "#/definitions/VaccineResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/vaccine/pet/{petId}": {
+      "get": {
+        "description": "",
+        "parameters": [
+          {
+            "name": "petId",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "authorization",
+            "in": "header",
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    },
+    "/vaccine/{id}": {
+      "get": {
+        "tags": [
+          "Vacina"
+        ],
+        "description": "Busca uma vacina pelo ID.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Vacina encontrada",
+            "schema": {
+              "$ref": "#/definitions/VaccineResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "404": {
+            "description": "Vacina não encontrada"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "put": {
+        "tags": [
+          "Vacina"
+        ],
+        "description": "Atualiza os dados de uma vacina existente.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          },
+          {
+            "name": "body",
+            "in": "body",
+            "description": "Dados atualizados da vacina",
+            "required": true,
+            "schema": {
+              "$ref": "#/definitions/VaccineCreateRequest"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Vacina atualizada com sucesso",
+            "schema": {
+              "$ref": "#/definitions/VaccineResponse"
+            }
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      },
+      "delete": {
+        "tags": [
+          "Vacina"
+        ],
+        "description": "Remove permanentemente uma vacina.",
+        "parameters": [
+          {
+            "name": "id",
+            "in": "path",
+            "required": true,
+            "type": "string"
+          }
+        ],
+        "responses": {
+          "204": {
+            "description": "Vacina excluída com sucesso"
+          },
+          "401": {
+            "description": "Unauthorized"
+          },
+          "500": {
+            "description": "Internal Server Error"
+          }
+        }
+      }
+    }
+  },
+  "definitions": {
+    "LoginRequest": {
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "example": "funcionario@exemplo.com"
+        },
+        "password": {
+          "type": "string",
+          "example": "minhasenha123"
+        }
+      }
+    },
+    "RegisterRequest": {
+      "type": "object",
+      "properties": {
+        "email": {
+          "type": "string",
+          "example": "novo@exemplo.com"
+        },
+        "password": {
+          "type": "string",
+          "example": "senha-segura"
+        }
+      }
+    },
+    "AuthResponse": {
+      "type": "object",
+      "properties": {
+        "user_id": {
+          "type": "string",
+          "example": "uuid-do-usuario"
+        },
+        "token": {
+          "type": "string",
+          "example": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9..."
+        }
+      }
+    },
+    "FinancialListRequest": {
+      "type": "object",
+      "properties": {
+        "clinic_id": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        },
+        "employee_id": {
+          "type": "string",
+          "example": "uuid-do-funcionario (opcional)"
+        }
+      }
+    },
+    "FinancialGetRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-da-transacao"
+        },
+        "clinic_id": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        }
+      }
+    },
+    "FinancialCreateRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-da-transacao"
+        },
+        "scheduling_id": {
+          "type": "string",
+          "example": "uuid-do-agendamento"
+        },
+        "description": {
+          "type": "string",
+          "example": "Pagamento de Banho e Tosa"
+        },
+        "amount": {
+          "type": "number",
+          "example": 150
+        },
+        "payment_method": {
+          "type": "string",
+          "example": "Cartão de Crédito"
+        },
+        "employee_id": {
+          "type": "string",
+          "example": "uuid-do-funcionario"
+        },
+        "clinic_id": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        }
+      }
+    },
+    "FinancialUpdateRequest": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-da-transacao"
+        },
+        "scheduling_id": {
+          "type": "string",
+          "example": "uuid-do-agendamento"
+        },
+        "description": {
+          "type": "string",
+          "example": "Manutenção de Equipamento"
+        },
+        "amount": {
+          "type": "number",
+          "example": 300
+        },
+        "payment_method": {
+          "type": "string",
+          "example": "Pix"
+        },
+        "employee_id": {
+          "type": "string",
+          "example": "uuid-do-funcionario"
+        },
+        "clinic_id": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        }
+      }
+    },
+    "FinancialResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-da-transacao"
+        },
+        "scheduling_id": {
+          "type": "string",
+          "example": "uuid-do-agendamento"
+        },
+        "description": {
+          "type": "string",
+          "example": "Pagamento de Banho e Tosa"
+        },
+        "amount": {
+          "type": "number",
+          "example": 150
+        },
+        "payment_method": {
+          "type": "string",
+          "example": "Cartão de Crédito"
+        },
+        "employee_id": {
+          "type": "string",
+          "example": "uuid-do-funcionario"
+        },
+        "clinic_id": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        },
+        "created_at": {
+          "type": "string",
+          "example": "2026-03-31T20:00:00Z"
+        }
+      }
+    },
+    "SchedulingCreateRequest": {
+      "type": "object",
+      "properties": {
+        "clinicId": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        },
+        "tutorId": {
+          "type": "string",
+          "example": "uuid-do-tutor"
+        },
+        "petId": {
+          "type": "string",
+          "example": "uuid-do-pet"
+        },
+        "employeeId": {
+          "type": "string",
+          "example": "uuid-do-funcionario"
+        },
+        "dateTime": {
+          "type": "string",
+          "example": "2026-04-10T14:00:00.000Z"
+        },
+        "status": {
+          "type": "string",
+          "example": "Agendado"
+        },
+        "totalValue": {
+          "type": "number",
+          "example": 120
+        },
+        "notes": {
+          "type": "string",
+          "example": "Banho e tosa completa"
+        }
+      }
+    },
+    "SchedulingUpdateRequest": {
+      "type": "object",
+      "properties": {
+        "clinicId": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        },
+        "tutorId": {
+          "type": "string",
+          "example": "uuid-do-tutor"
+        },
+        "petId": {
+          "type": "string",
+          "example": "uuid-do-pet"
+        },
+        "employeeId": {
+          "type": "string",
+          "example": "uuid-do-funcionario"
+        },
+        "dateTime": {
+          "type": "string",
+          "example": "2026-04-11T10:30:00.000Z"
+        },
+        "status": {
+          "type": "string",
+          "example": "Confirmado"
+        },
+        "totalValue": {
+          "type": "number",
+          "example": 140
+        },
+        "notes": {
+          "type": "string",
+          "example": "Confirmado por telefone"
+        }
+      }
+    },
+    "SchedulingResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-do-agendamento"
+        },
+        "clinicId": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        },
+        "tutorId": {
+          "type": "string",
+          "example": "uuid-do-tutor"
+        },
+        "petId": {
+          "type": "string",
+          "example": "uuid-do-pet"
+        },
+        "employeeId": {
+          "type": "string",
+          "example": "uuid-do-funcionario"
+        },
+        "dateTime": {
+          "type": "string",
+          "example": "2026-04-10T14:00:00.000Z"
+        },
+        "status": {
+          "type": "string",
+          "example": "Agendado"
+        },
+        "totalValue": {
+          "type": "number",
+          "example": 120
+        },
+        "notes": {
+          "type": "string",
+          "example": "Banho e tosa completa"
+        },
+        "createdAt": {
+          "type": "string",
+          "example": "2026-04-01T12:00:00.000Z"
+        }
+      }
+    },
+    "ServiceCreateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Banho e tosa"
+        },
+        "description": {
+          "type": "string",
+          "example": "Banho e tosa em cachorro"
+        },
+        "price": {
+          "type": "number",
+          "example": 90
+        },
+        "duration": {
+          "type": "number",
+          "example": 90
+        }
+      }
+    },
+    "ServiceUpdateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Banho e tosa"
+        },
+        "description": {
+          "type": "string",
+          "example": "Banho e tosa completo"
+        },
+        "price": {
+          "type": "number",
+          "example": 100
+        },
+        "duration": {
+          "type": "number",
+          "example": 90
+        }
+      }
+    },
+    "ServiceResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-do-servico"
+        },
+        "name": {
+          "type": "string",
+          "example": "Banho e tosa"
+        },
+        "description": {
+          "type": "string",
+          "example": "Banho e tosa completo"
+        },
+        "price": {
+          "type": "number",
+          "example": 120
+        },
+        "duration": {
+          "type": "number",
+          "example": 90
+        }
+      }
+    },
+    "ClinicCreateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Pet Flow Clinic"
+        },
+        "cnpj": {
+          "type": "string",
+          "example": "12.345.678/0001-90"
+        },
+        "address": {
+          "type": "string",
+          "example": "Rua das Flores, 123"
+        },
+        "phone": {
+          "type": "string",
+          "example": "(11) 99999-9999"
+        },
+        "email": {
+          "type": "string",
+          "example": "contato@petflow.com"
+        }
+      }
+    },
+    "ClinicResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-da-clinica"
+        },
+        "name": {
+          "type": "string",
+          "example": "Pet Flow Clinic"
+        },
+        "cnpj": {
+          "type": "string",
+          "example": "12.345.678/0001-90"
+        },
+        "address": {
+          "type": "string",
+          "example": "Rua das Flores, 123"
+        },
+        "phone": {
+          "type": "string",
+          "example": "(11) 99999-9999"
+        },
+        "email": {
+          "type": "string",
+          "example": "contato@petflow.com"
+        },
+        "createdAt": {
+          "type": "string",
+          "example": "2026-04-13T12:00:00Z"
+        }
+      }
+    },
+    "EmployeeCreateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "João Silva"
+        },
+        "cpf": {
+          "type": "string",
+          "example": "123.456.789-00"
+        },
+        "address": {
+          "type": "string",
+          "example": "Av. Paulista, 1000"
+        },
+        "phone": {
+          "type": "string",
+          "example": "(11) 88888-8888"
+        },
+        "email": {
+          "type": "string",
+          "example": "joao@exemplo.com"
+        },
+        "role": {
+          "type": "string",
+          "example": "Veterinário"
+        }
+      }
+    },
+    "EmployeeResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-do-funcionario"
+        },
+        "name": {
+          "type": "string",
+          "example": "João Silva"
+        },
+        "cpf": {
+          "type": "string",
+          "example": "123.456.789-00"
+        },
+        "address": {
+          "type": "string",
+          "example": "Av. Paulista, 1000"
+        },
+        "phone": {
+          "type": "string",
+          "example": "(11) 88888-8888"
+        },
+        "email": {
+          "type": "string",
+          "example": "joao@exemplo.com"
+        },
+        "role": {
+          "type": "string",
+          "example": "Veterinário"
+        },
+        "createdAt": {
+          "type": "string",
+          "example": "2026-04-13T12:00:00Z"
+        }
+      }
+    },
+    "PetCreateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Rex"
+        },
+        "species": {
+          "type": "string",
+          "example": "Cachorro"
+        },
+        "breed": {
+          "type": "string",
+          "example": "Labrador"
+        },
+        "age": {
+          "type": "number",
+          "example": 5
+        },
+        "weight": {
+          "type": "number",
+          "example": 30.5
+        },
+        "tutorId": {
+          "type": "string",
+          "example": "uuid-do-tutor"
+        }
+      }
+    },
+    "PetResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-do-pet"
+        },
+        "name": {
+          "type": "string",
+          "example": "Rex"
+        },
+        "species": {
+          "type": "string",
+          "example": "Cachorro"
+        },
+        "breed": {
+          "type": "string",
+          "example": "Labrador"
+        },
+        "age": {
+          "type": "number",
+          "example": 5
+        },
+        "weight": {
+          "type": "number",
+          "example": 30.5
+        },
+        "tutorId": {
+          "type": "string",
+          "example": "uuid-do-tutor"
+        },
+        "createdAt": {
+          "type": "string",
+          "example": "2026-04-13T12:00:00Z"
+        }
+      }
+    },
+    "TutorCreateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Maria Oliveira"
+        },
+        "cpf": {
+          "type": "string",
+          "example": "987.654.321-00"
+        },
+        "address": {
+          "type": "string",
+          "example": "Rua Aclimação, 50"
+        },
+        "phone": {
+          "type": "string",
+          "example": "(11) 77777-7777"
+        },
+        "email": {
+          "type": "string",
+          "example": "maria@exemplo.com"
+        }
+      }
+    },
+    "TutorResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-do-tutor"
+        },
+        "name": {
+          "type": "string",
+          "example": "Maria Oliveira"
+        },
+        "cpf": {
+          "type": "string",
+          "example": "987.654.321-00"
+        },
+        "address": {
+          "type": "string",
+          "example": "Rua Aclimação, 50"
+        },
+        "phone": {
+          "type": "string",
+          "example": "(11) 77777-7777"
+        },
+        "email": {
+          "type": "string",
+          "example": "maria@exemplo.com"
+        },
+        "createdAt": {
+          "type": "string",
+          "example": "2026-04-13T12:00:00Z"
+        }
+      }
+    },
+    "VaccineCreateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "V10"
+        },
+        "description": {
+          "type": "string",
+          "example": "Vacina múltipla para cães"
+        },
+        "batch": {
+          "type": "string",
+          "example": "AB1234"
+        },
+        "expirationDate": {
+          "type": "string",
+          "example": "2027-01-01T00:00:00Z"
+        }
+      }
+    },
+    "VaccineResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-da-vacina"
+        },
+        "name": {
+          "type": "string",
+          "example": "V10"
+        },
+        "description": {
+          "type": "string",
+          "example": "Vacina múltipla para cães"
+        },
+        "batch": {
+          "type": "string",
+          "example": "AB1234"
+        },
+        "expirationDate": {
+          "type": "string",
+          "example": "2027-01-01T00:00:00Z"
+        },
+        "createdAt": {
+          "type": "string",
+          "example": "2026-04-13T12:00:00Z"
+        }
+      }
+    },
+    "ProductCreateRequest": {
+      "type": "object",
+      "properties": {
+        "name": {
+          "type": "string",
+          "example": "Ração Premium"
+        },
+        "description": {
+          "type": "string",
+          "example": "Ração para cães adultos de porte médio"
+        },
+        "price": {
+          "type": "number",
+          "example": 150
+        },
+        "stock": {
+          "type": "number",
+          "example": 50
+        },
+        "category": {
+          "type": "string",
+          "example": "Alimentação"
+        }
+      }
+    },
+    "ProductResponse": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "example": "uuid-do-produto"
+        },
+        "name": {
+          "type": "string",
+          "example": "Ração Premium"
+        },
+        "description": {
+          "type": "string",
+          "example": "Ração para cães adultos de porte médio"
+        },
+        "price": {
+          "type": "number",
+          "example": 150
+        },
+        "stock": {
+          "type": "number",
+          "example": 50
+        },
+        "category": {
+          "type": "string",
+          "example": "Alimentação"
+        },
+        "createdAt": {
+          "type": "string",
+          "example": "2026-04-13T12:00:00Z"
+        }
+      }
+    }
+  },
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ]
+}
