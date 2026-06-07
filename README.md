@@ -1,4 +1,4 @@
-# TÍTULO DO PROJETO
+# MEDHUB
 
 `CURSO: Sistemas de Informação`
 
@@ -6,20 +6,22 @@
 
 `SEMESTRE: 6º`
 
-Descrever resumidamente, em um ou dois parágrafos, o projeto que está sendo desenvolvido.
+O projeto consiste no desenvolvimento de um sistema de Agenda Médica Distribuída que permite o gerenciamento e o agendamento online de consultas entre pacientes e profissionais de saúde. A plataforma possibilita que médicos cadastrem seus horários disponíveis e serviços oferecidos, enquanto os pacientes podem consultar essas informações e realizar agendamentos de forma prática e organizada.
 
+A solução será estruturada com base em uma arquitetura distribuída, na qual diferentes componentes do sistema serão responsáveis por funções específicas, como interface com o usuário, processamento das regras de negócio e armazenamento dos dados. Essa separação contribui para maior organização, escalabilidade e facilidade de manutenção do sistema.
+
+O sistema tem como objetivo otimizar o processo de agendamento, reduzir conflitos de horário e facilitar o acesso dos pacientes às consultas médicas, proporcionando uma gestão mais eficiente das agendas dos profissionais de saúde.
 ## Integrantes
 
-* [Nome completo do aluno 1](docs/atas/aluno1.md)
-* [Nome completo do aluno 2](docs/atas/aluno2.md)
-* [Nome completo do aluno 3](docs/atas/aluno3.md)
-* [Nome completo do aluno 4](docs/atas/aluno4.md)
-* [Nome completo do aluno 5](docs/atas/aluno5.md)
-* [Nome completo do aluno 6](docs/atas/aluno6.md)
+* [Alice Abreu dos Reis](docs/atas/aluno1.md)
+* [Gabriel dos Reis Nascimento](docs/atas/aluno2.md)
+* [Martha Beatriz Siqueira da Silva](docs/atas/aluno3.md)
+* [Omar Petronilio Martins de Abreu](docs/atas/aluno4.md)
+* [Letícia Oliveira Aquino](docs/atas/aluno5.md)
 
 ## Orientador
 
-* Nome completo do professor 1
+* Kleber Jacques Ferreira de Souza
 
 ## 📊 Relatório de Contribuições
 
